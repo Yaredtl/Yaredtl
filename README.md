@@ -1,16 +1,26 @@
-## Hi there 👋
+### 🚀 Fullstack Developer
 
-<!--
-**Yaredtl/Yaredtl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend**
+- ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=flat-square&logo=angular&logoColor=white)
+- ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
 
-Here are some ideas to get you started:
+**Backend**
+- ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+- ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)
+- ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**(ESP) Herramientas | (ENG) Tools**
+- ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
+- ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+
+### (ESP) 📈 Mi camino actual
+
+* 🌱 **Actualmente mejorando conocimientos en:** Java y Angular.
+* 🎯 **Próximos aprendizajes:** React y Python.
+
+### (ENG) 📈 Current Path
+
+* 🌱 **Currently enhancing my skills in:** Java and Angular.
+* 🎯 **Future learning goals:** React and Python.
